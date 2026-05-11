@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme{
+    --color-orange400: #f25f3a;
+    --color-orangeop50: #f25f3a87;
+    --color-orangeop25: #f0725227;
+    --color-orange10: #f072520a;
+    --color-lightorange: #fffbfb;
+    --color-lightorangebutton: #ff9361;
+    --color-blue950: #242d52;
+    --color-gray: #ffffff83;
+    --color-grey950: #1d1e25;
+    --color-grey50: #fafafa;
+    --color-greyop50: #1d1e257c;
+    --font-bvpro: "Be Vietnam Pro", sans-serif;
+}
